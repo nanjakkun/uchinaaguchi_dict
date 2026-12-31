@@ -8,7 +8,7 @@ import tailwindcss from '@tailwindcss/vite';
 export default defineConfig({
   site: 'https://nanjakkun.github.io',
   base: '/uchinaaguchi_dict',
-  integrations: [react(), tailwindcss()],
+  integrations: [react()],
   vite: {
     ssr: {
       noExternal: [],
