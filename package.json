@@ -2,6 +2,9 @@
   "name": "uchinaaguchi_dict",
   "type": "module",
   "version": "0.1.0",
+  "engines": {
+    "node": ">=26.0.0"
+  },
   "scripts": {
     "dev": "astro dev --host 0.0.0.0",
     "start": "astro dev",
@@ -25,7 +28,7 @@
   },
   "devDependencies": {
     "@playwright/test": "^1.58.2",
-    "@types/node": "^25.3.5",
+    "@types/node": "^26.6.12",
     "prettier": "^3.8.1",
     "prettier-plugin-astro": "^0.14.1"
   }
